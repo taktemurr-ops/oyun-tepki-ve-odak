@@ -16,7 +16,7 @@ dependencies:
   zihin_motoru:
     git:
       url: https://github.com/taktemurr-ops/zihin-motoru
-      ref: 0e20014c4303cf383b599fa8429d1a8865c18c5c
+      ref: 5df20d1d972481d5f1d750488865461cc6ed072e
 
 dev_dependencies:
   flutter_test:
